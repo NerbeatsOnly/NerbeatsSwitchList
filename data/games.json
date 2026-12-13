@@ -1677,6 +1677,98 @@
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },
+
+ {
+    "id": 142,
+    "title": "GTA V",
+    "name": "GTA V",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/GTA V.jpg",
+    "image": "covers/switch covers/GTA V.jpg",
+    "size": "50",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+   {
+    "id": 142,
+    "title": "FIGHT NIGHT CHAMPION",
+    "name": "FIGHT NIGHT CHAMPION",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/FIGHT NIGHT CHAMPION.jpg",
+    "image": "covers/switch covers/FIGHT NIGHT CHAMPION.jpg",
+    "size": "6",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+  {
+    "id": 142,
+    "title": "CALL OF DUTY MODERN WARFARE 4",
+    "name": "CALL OF DUTY MODERN WARFARE 4",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/CALL OF DUTY MODERN WARFARE 4.jpg",
+    "image": "covers/switch covers/CALL OF DUTY MODERN WARFARE 4.jpg",
+    "size": "11",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+  {
+    "id": 142,
+    "title": "POKOPIA",
+    "name": "POKOPIA",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/POKOPIA.jpg",
+    "image": "covers/switch covers/POKOPIA.jpg",
+    "size": "11",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+  {
+    "id": 142,
+    "title": "TEKKEN 6",
+    "name": "TEKKEN 6",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/TEKKEN 6.jpg",
+    "image": "covers/switch covers/TEKKEN 6.jpg",
+    "size": "7",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+{
+    "id": 142,
+    "title": "X-MEN ORIGINS WOLVERINE",
+    "name": "X-MEN ORIGINS WOLVERINE",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/X-MEN ORIGINS WOLVERINE.jpg",
+    "image": "covers/switch covers/X-MEN ORIGINS WOLVERINE.jpg",
+    "size": "8",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+  {
+    "id": 142,
+    "title": "GOD OF WAR 1 & 2",
+    "name": "GOD OF WAR COLLECTION",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/GOD OF WAR COLLECTION.jpg",
+    "image": "covers/switch covers/GOD OF WAR COLLECTION.jpg",
+    "size": "4",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
   {
     "id": 143,
     "title": "GUILTY GEAR STRIVE",

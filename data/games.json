@@ -3125,6 +3125,20 @@
     "sizeEstimate": true,
     "offlineMultiplayer": true
   },
+
+ {
+    "id": 255,
+    "title": "THE OUTER WORLDS",
+    "name": "THE OUTER WORLDS",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/THE OUTER WORLDS.jpg",
+    "image": "covers/switch covers/THE OUTER WORLDS.jpg",
+    "size": "17",
+    "sizeEstimate": true,
+    "offlineMultiplayer": true
+  },
+
   {
     "id": 256,
     "title": "MURDER ON THE MARINE EXPRESS",

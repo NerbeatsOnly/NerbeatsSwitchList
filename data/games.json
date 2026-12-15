@@ -1717,6 +1717,32 @@
     "offlineMultiplayer": false
   },
 
+   {
+    "id": 142,
+    "title": "CALL OF DUTY MODERN WARFARE 3",
+    "name": "CALL OF DUTY MODERN WARFARE 3",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/CALL OF DUTY MODERN WARFARE 3.jpg",
+    "image": "covers/switch covers/CALL OF DUTY MODERN WARFARE 3.jpg",
+    "size": "9",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+   {
+    "id": 142,
+    "title": "DONKEY KONG BANANZA",
+    "name": "DONKEY KONG BANANZA",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/DONKEY KONG BANANZA.jpg",
+    "image": "covers/switch covers/DONKEY KONG BANANZA.jpg",
+    "size": "11",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
   {
     "id": 142,
     "title": "POKOPIA",

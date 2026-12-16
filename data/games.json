@@ -1796,6 +1796,32 @@
   },
 
   {
+    "id": 142,
+    "title": "GOD OF WAR III",
+    "name": "GOD OF WAR III",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/GOD OF WAR III.jpg",
+    "image": "covers/switch covers/GOD OF WAR III.jpg",
+    "size": "25",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+    {
+    "id": 142,
+    "title": "MARIO KART WORLD",
+    "name": "MARIO KART WORLD",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/MARIO KART WORLD.jpg",
+    "image": "covers/switch covers/MARIO KART WORLD.jpg",
+    "size": "10",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+  {
     "id": 143,
     "title": "GUILTY GEAR STRIVE",
     "name": "GUILTY GEAR STRIVE",

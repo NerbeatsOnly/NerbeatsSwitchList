@@ -501,6 +501,46 @@
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },
+
+ {
+    "id": 44,
+    "title": "CALL OF DUTY ADVANCED WARFARE",
+    "name": "CALL OF DUTY ADVANCED WARFARE",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/CALL OF DUTY ADVANCED WARFARE.JPG",
+    "image": "covers/switch covers/CALL OF DUTY ADVANCED WARFARE.JPG",
+    "size": "22",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+   {
+    "id": 44,
+    "title": "PROTOTYPE",
+    "name": "PROTOTYPE",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/PROTOTYPE.JPG",
+    "image": "covers/switch covers/PROTOTYPE.JPG",
+    "size": "7",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+   {
+    "id": 44,
+    "title": "THE LEGEND OF ZELDA OCARINA OF TIME",
+    "name": "THE LEGEND OF ZELDA OCARINA OF TIME",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/THE LEGEND OF ZELDA OCARINA OF TIME.JPG",
+    "image": "covers/switch covers/THE LEGEND OF ZELDA OCARINA OF TIME.JPG",
+    "size": "25",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
   {
     "id": 45,
     "title": "CAPCOM FIGHTING COLLECTION",

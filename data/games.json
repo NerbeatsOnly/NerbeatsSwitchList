@@ -1785,7 +1785,7 @@
 
   {
     "id": 142,
-    "title": "POKOPIA",
+    "title": "POKEMON POKOPIA",
     "name": "POKOPIA",
     "platform": "Switch",
     "category": "Nintendo Switch",
@@ -2341,6 +2341,46 @@
     "sizeEstimate": true,
     "offlineMultiplayer": true
   },
+
+  {
+    "id": 182,
+    "title": "THE EVIL WITHIN",
+    "name": "THE EVIL WITHIN",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/THE EVIL WITHIN.jpg",
+    "image": "covers/switch covers/THE EVIL WITHIN.jpg",
+    "size": "12",
+    "sizeEstimate": true,
+    "offlineMultiplayer": true
+  },
+
+    {
+    "id": 182,
+    "title": "SLEEPING DOGS",
+    "name": "SLEEPING DOGS",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/SLEEPING DOGS.jpg",
+    "image": "covers/switch covers/SLEEPING DOGS.jpg",
+    "size": "15",
+    "sizeEstimate": true,
+    "offlineMultiplayer": true
+  },
+
+    {
+    "id": 182,
+    "title": "FALLOUT 3",
+    "name": "FALLOUT 3",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/FALLOUT 3.jpg",
+    "image": "covers/switch covers/FALLOUT 3.jpg",
+    "size": "9",
+    "sizeEstimate": true,
+    "offlineMultiplayer": true
+  },
+
   {
     "id": 183,
     "title": "KIRBY FIGHTERS 2",

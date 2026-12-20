@@ -2355,6 +2355,87 @@
     "offlineMultiplayer": true
   },
 
+   {
+    "id": 182,
+    "title": "SSX ON TOUR",
+    "name": "SSX ON TOUR",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/SSX ON TOUR.jpg",
+    "image": "covers/switch covers/SSX ON TOUR.jpg",
+    "size": "2",
+    "sizeEstimate": true,
+    "offlineMultiplayer": true
+  },
+
+    {
+    "id": 182,
+    "title": "TRANSFORMERS THE GAME",
+    "name": "TRANSFORMERS THE GAME",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/TRANSFORMERS THE GAME.jpg",
+    "image": "covers/switch covers/TRANSFORMERS THE GAME.jpg",
+    "size": "3",
+    "sizeEstimate": true,
+    "offlineMultiplayer": true
+  },
+
+    {
+    "id": 182,
+    "title": "WWE ALL STARS",
+    "name": "WWE ALL STARS",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/WWE ALL STARS.jpg",
+    "image": "covers/switch covers/WWE ALL STARS.jpg",
+    "size": "6",
+    "sizeEstimate": true,
+    "offlineMultiplayer": true
+  },
+
+  
+    {
+    "id": 182,
+    "title": "BULLY",
+    "name": "BULLY",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/BULLY.jpg",
+    "image": "covers/switch covers/BULLY.jpg",
+    "size": "3",
+    "sizeEstimate": true,
+    "offlineMultiplayer": true
+  },
+
+  
+    {
+    "id": 182,
+    "title": "HALF LIFE 2",
+    "name": "HALF LIFE 2",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/HALF LIFE 2.jpg",
+    "image": "covers/switch covers/HALF LIFE 2.jpg",
+    "size": "12",
+    "sizeEstimate": true,
+    "offlineMultiplayer": true
+  },
+
+     {
+    "id": 182,
+    "title": "REMEMBER ME",
+    "name": "REMEMBER ME",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/REMEMBER ME.jpg",
+    "image": "covers/switch covers/REMEMBER ME.jpg",
+    "size": "8",
+    "sizeEstimate": true,
+    "offlineMultiplayer": true
+  },
+
+
     {
     "id": 182,
     "title": "SLEEPING DOGS",

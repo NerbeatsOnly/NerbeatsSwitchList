@@ -1359,16 +1359,43 @@
   },
   {
     "id": 113,
-    "title": "ETELIER RYZA 3",
-    "name": "ETELIER RYZA 3",
+    "title": "ATELIER RYZA 3",
+    "name": "ATELIER RYZA 3",
     "platform": "Switch",
     "category": "Nintendo Switch",
-    "cover": "covers/switch covers/ETELIER RYZA 3.jpg",
-    "image": "covers/switch covers/ETELIER RYZA 3.jpg",
+    "cover": "covers/switch covers/ATELIER RYZA 3.jpg",
+    "image": "covers/switch covers/ATELIER RYZA 3.jpg",
     "size": "8",
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },
+
+ {
+    "id": 113,
+    "title": "ATELIER RYZA 2",
+    "name": "ATELIER RYZA 2",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/ATELIER RYZA 2.JPG",
+    "image": "covers/switch covers/ATELIER RYZA 2.JPG",
+    "size": "8",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+   {
+    "id": 113,
+    "title": "ATELIER RYZA",
+    "name": "ATELIER RYZA",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/ATELIER RYZA.JPG",
+    "image": "covers/switch covers/ATELIER RYZA.JPG",
+    "size": "8",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
   {
     "id": 114,
     "title": "EVERYBODY 1-2 SWITCH",

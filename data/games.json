@@ -567,13 +567,13 @@
   },
   {
     "id": 47,
-    "title": "CAPTAIN TSUBASA",
-    "name": "CAPTAIN TSUBASA",
+    "title": "CAPTAIN TSUBASA 2",
+    "name": "CAPTAIN TSUBASA 2",
     "platform": "Switch",
     "category": "Nintendo Switch",
-    "cover": "covers/switch covers/CAPTAIN TSUBASA.JPG",
-    "image": "covers/switch covers/CAPTAIN TSUBASA.JPG",
-    "size": "8",
+    "cover": "covers/switch covers/CAPTAIN TSUBASA 2.JPG",
+    "image": "covers/switch covers/CAPTAIN TSUBASA 2.JPG",
+    "size": "12",
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },
@@ -597,7 +597,7 @@
     "category": "Nintendo Switch",
     "cover": "covers/switch covers/CARS 3 DRIVEN TO WIN.jpg",
     "image": "covers/switch covers/CARS 3 DRIVEN TO WIN.jpg",
-    "size": "8",
+    "size": "5",
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },
@@ -651,13 +651,13 @@
   },
   {
     "id": 54,
-    "title": "CIVILIZATION VI",
-    "name": "CIVILIZATION VI",
+    "title": "CIVILIZATION VII",
+    "name": "CIVILIZATION VII",
     "platform": "Switch",
     "category": "Nintendo Switch",
-    "cover": "covers/switch covers/CIVILIZATION VI.jpg",
-    "image": "covers/switch covers/CIVILIZATION VI.jpg",
-    "size": "12",
+    "cover": "covers/switch covers/CIVILIZATION VII.jpg",
+    "image": "covers/switch covers/CIVILIZATION VII.jpg",
+    "size": "7",
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },
@@ -1365,7 +1365,7 @@
     "category": "Nintendo Switch",
     "cover": "covers/switch covers/ATELIER RYZA 3.jpg",
     "image": "covers/switch covers/ATELIER RYZA 3.jpg",
-    "size": "8",
+    "size": "11",
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },
@@ -1378,7 +1378,7 @@
     "category": "Nintendo Switch",
     "cover": "covers/switch covers/ATELIER RYZA 2.JPG",
     "image": "covers/switch covers/ATELIER RYZA 2.JPG",
-    "size": "8",
+    "size": "15",
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },
@@ -1391,7 +1391,7 @@
     "category": "Nintendo Switch",
     "cover": "covers/switch covers/ATELIER RYZA.JPG",
     "image": "covers/switch covers/ATELIER RYZA.JPG",
-    "size": "8",
+    "size": "7",
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },
@@ -1488,7 +1488,7 @@
     "category": "Nintendo Switch",
     "cover": "covers/switch covers/FATE SAMURAI REMNANT.JPG",
     "image": "covers/switch covers/FATE SAMURAI REMNANT.JPG",
-    "size": "8",
+    "size": "11",
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },
@@ -1948,6 +1948,20 @@
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },
+
+ {
+    "id": 147,
+    "title": "HADES UPRISING",
+    "name": "HADES UPRISING",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/HADES UPRISING.jpg",
+    "image": "covers/switch covers/HADES UPRISING.jpg",
+    "size": "3",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
   {
     "id": 148,
     "title": "HARVEST MOON LIGHT OF HOPE",
@@ -5115,7 +5129,7 @@
     "category": "Nintendo Switch",
     "cover": "covers/switch covers/SWORD ART ONLINE FRACTURED DAYDREAM.jpg",
     "image": "covers/switch covers/SWORD ART ONLINE FRACTURED DAYDREAM.jpg",
-    "size": "13",
+    "size": "14",
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },

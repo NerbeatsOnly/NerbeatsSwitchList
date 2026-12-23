@@ -179,9 +179,11 @@ window.renderGames = function renderGames(list){
      data-cover="${game.cover}">
 
             <img
-                src="${game.cover}"
-                alt="${game.title}"
-                loading="lazy">
+    src="${game.cover}"
+    alt="${game.title}"
+    loading="eager"
+    decoding="async"
+    onerror="this.style.opacity='0'; console.error('Cover failed:', this.src);">
 
             <div class="game-info">
 

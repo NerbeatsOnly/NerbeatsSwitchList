@@ -192,11 +192,24 @@
     "name": "AVATAR THE LAST AIR BENDER",
     "platform": "Switch",
     "category": "Nintendo Switch",
-    "size": "4",
+    "size": "8",
     "cover": "covers/switch covers/AVATAR THE LAST AIR BENDER.JPG",
     "image": "covers/switch covers/AVATAR THE LAST AIR BENDER.JPG",
     "offlineMultiplayer": false
   },
+
+ {
+    "id": 18,
+    "title": "AVATAR THE FIGHTING GAME",
+    "name": "AVATAR THE FIGHTING GAME",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "size": "8",
+    "cover": "covers/switch covers/AVATAR THE FIGHTING GAME.jpg",
+    "image": "covers/switch covers/AVATAR THE FIGHTING GAME.jpg",
+    "offlineMultiplayer": false
+  },
+
   {
     "id": 19,
     "title": "BAKI HANMA BLOOD ARENA",
@@ -865,6 +878,73 @@
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },
+
+  {
+    "id": 71,
+    "title": "DARKSIDERS II",
+    "name": "DARKSIDERS II",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/DARKSIDERS II.jpg",
+    "image": "covers/switch covers/DARKSIDERS II.jpg",
+    "size": "5",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+    {
+    "id": 71,
+    "title": "DARKSIDERS WARMASTERED EDITION",
+    "name": "DARKSIDERS WARMASTERED EDITION",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/DARKSIDERS WARMASTERED EDITION.jpg",
+    "image": "covers/switch covers/DARKSIDERS WARMASTERED EDITION.jpg",
+    "size": "14",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+    {
+    "id": 71,
+    "title": "DARKSIDERS GENESIS",
+    "name": "DARKSIDERS GENESIS",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/DARKSIDERS GENESIS.jpg",
+    "image": "covers/switch covers/DARKSIDERS GENESIS.jpg",
+    "size": "10",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+      {
+    "id": 71,
+    "title": "BOOMERANG FU",
+    "name": "BOOMERANG FU",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/BOOMERANG FU.jpg",
+    "image": "covers/switch covers/BOOMERANG FU.jpg",
+    "size": "1",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+      {
+    "id": 71,
+    "title": "PICO PARK",
+    "name": "PICO PARK",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/PICO PARK.jpg",
+    "image": "covers/switch covers/PICO PARK.jpg",
+    "size": "1",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+
   {
     "id": 72,
     "title": "DAVE THE DIVER",

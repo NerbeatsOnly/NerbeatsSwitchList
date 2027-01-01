@@ -957,6 +957,137 @@
     "sizeEstimate": true,
     "offlineMultiplayer": false
   },
+
+ {
+    "id": 72,
+    "title": "THE AMAZING SPIDER MAN",
+    "name": "THE AMAZING SPIDER MAN",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/THE AMAZING SPIDER MAN.JPG",
+    "image": "covers/switch covers/THE AMAZING SPIDER MAN.JPG",
+    "size": "8",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+   {
+    "id": 72,
+    "title": "THE AMAZING SPIDER MAN 2",
+    "name": "THE AMAZING SPIDER MAN 2",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/THE AMAZING SPIDER MAN 2.JPG",
+    "image": "covers/switch covers/THE AMAZING SPIDER MAN 2.JPG",
+    "size": "10",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+  {
+    "id": 72,
+    "title": "FIGHT NIGHT ROUND 3",
+    "name": "FIGHT NIGHT ROUND 3",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/FIGHT NIGHT ROUND 3.JPG",
+    "image": "covers/switch covers/FIGHT NIGHT ROUND 3.JPG",
+    "size": "3",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+  {
+    "id": 72,
+    "title": "ONIMUSHA 3",
+    "name": "ONIMUSHA 3",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/ONIMUSHA 3.JPG",
+    "image": "covers/switch covers/ONIMUSHA 3.JPG",
+    "size": "3",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+  {
+    "id": 72,
+    "title": "THE THIRD BIRTHDAY",
+    "name": "THE 3RD BIRTHDAY",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/THE 3RD BIRTHDAY.JPG",
+    "image": "covers/switch covers/THE 3RD BIRTHDAY.JPG",
+    "size": "3",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+    {
+    "id": 72,
+    "title": "THE LAST OF US",
+    "name": "THE LAST OF US",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/THE LAST OF US.JPG",
+    "image": "covers/switch covers/THE LAST OF US.JPG",
+    "size": "26",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+    {
+    "id": 72,
+    "title": "BASARA 3",
+    "name": "BASARA 3",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/BASARA 3.JPG",
+    "image": "covers/switch covers/BASARA 3.JPG",
+    "size": "5",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+    {
+    "id": 72,
+    "title": "DEF JAM FIGHT FOR NY",
+    "name": "DEF JAM FIGHT FOR NY",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/DEF JAM FIGHT FOR NY.JPG",
+    "image": "covers/switch covers/DEF JAM FIGHT FOR NY.JPG",
+    "size": "6",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+  {
+    "id": 72,
+    "title": "METAL GEAR SOLID V",
+    "name": "METAL GEAR SOLID V",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/METAL GEAR SOLID V.JPG",
+    "image": "covers/switch covers/METAL GEAR SOLID V.JPG",
+    "size": "2",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
+   {
+    "id": 72,
+    "title": "SPIDER MAN WEB OF SHADOWS",
+    "name": "SPIDER MAN WEB OF SHADOWS",
+    "platform": "Switch",
+    "category": "Nintendo Switch",
+    "cover": "covers/switch covers/SPIDER MAN WEB OF SHADOWS.JPG",
+    "image": "covers/switch covers/SPIDER MAN WEB OF SHADOWS.JPG",
+    "size": "6",
+    "sizeEstimate": true,
+    "offlineMultiplayer": false
+  },
+
   {
     "id": 73,
     "title": "DAYMARE 1994",
